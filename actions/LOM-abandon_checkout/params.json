@@ -1,7 +1,6 @@
 {
     "category": "plugins",
     "display": "Abandon checkout (server)",
-    "doc": "Acknowledge checkout abandon — pair with client abandon action and success-page guard.",
     "type": "server_side",
     "fields": {
         "LOM": {
@@ -23,7 +22,7 @@
     },
     "returned_values": {
         "LOO": {
-            "caption": "abandoned",
+            "caption": "Abandoned",
             "name": "abandoned",
             "rank": 0,
             "value": "boolean"

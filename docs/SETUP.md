@@ -97,7 +97,6 @@ Drag **lomi. Pay button** onto the page:
 | Checkout URL | `checkout_url` from create session step |
 | Button text | Label (default: “Pay with lomi.”) |
 | Use image button | Show `pay-with-lomi.webp` CTA |
-| Show secured badge | `secured-by-lomi.webp` below button |
 | Checkout mode | `redirect` (default) or `embed` |
 
 Events: `onclick`, `oncomplete` (embed), `onerror`.
@@ -106,7 +105,7 @@ Embed completion also dispatches `lomi:checkout-complete` on `window`.
 
 ## 7. Checkout branding element
 
-**lomi. Checkout branding**: read-only row of payment method icons + secured badge for checkout pages (PrestaShop/Woo parity).
+**lomi. Checkout branding**: read-only row of payment method logos for checkout pages (PrestaShop/Woo parity).
 
 ## 8. Embed mode
 

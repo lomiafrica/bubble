@@ -12,7 +12,7 @@
         },
         "LON": {
             "caption": "Event header",
-            "doc": "X-Lomi-Event header value (optional if included in body)",
+            "doc": "X-Lomi-Event header value. Optional if the body includes the event.",
             "editor": "DynamicValue",
             "name": "event_header",
             "optional": true,
@@ -22,49 +22,49 @@
     },
     "returned_values": {
         "LOO": {
-            "caption": "event",
+            "caption": "Event",
             "name": "event",
             "rank": 0,
             "value": "text"
         },
         "LOP": {
-            "caption": "checkout_session_id",
+            "caption": "Checkout session ID",
             "name": "checkout_session_id",
             "rank": 1,
             "value": "text"
         },
         "LOQ": {
-            "caption": "transaction_id",
+            "caption": "Transaction ID",
             "name": "transaction_id",
             "rank": 2,
             "value": "text"
         },
         "LOR": {
-            "caption": "amount",
+            "caption": "Amount",
             "name": "amount",
             "rank": 3,
             "value": "number"
         },
         "LOS": {
-            "caption": "currency_code",
+            "caption": "Currency",
             "name": "currency_code",
             "rank": 4,
             "value": "text"
         },
         "LOT": {
-            "caption": "metadata_json",
+            "caption": "Metadata (JSON)",
             "name": "metadata_json",
             "rank": 5,
             "value": "text"
         },
         "LOU": {
-            "caption": "bubble_thing_id",
+            "caption": "Bubble Thing ID",
             "name": "bubble_thing_id",
             "rank": 6,
             "value": "text"
         },
         "LOV": {
-            "caption": "bubble_thing_type",
+            "caption": "Bubble Thing type",
             "name": "bubble_thing_type",
             "rank": 7,
             "value": "text"

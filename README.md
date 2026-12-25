@@ -8,8 +8,8 @@ Bubble.io plugin for accepting payments via [lomi.](https://lomi.africa) hosted 
 |-----------|---------|
 | **Server actions** | Create/get session, test connection, webhooks, complete-if-paid, abandon, URL builder |
 | **Client actions** | Redirect, embed modal, mark redirect, abandon checkout |
-| **Pay button element** | Branded CTA with image mode + secured badge |
-| **Checkout branding element** | Payment method icons row |
+| **Pay button element** | Text or image "Pay with lomi." button |
+| **Checkout branding element** | Payment method logos row |
 | **API connector** | Optional raw calls (initialize in Plugin Editor after sync) |
 | **`lib/` + `scripts/smoke-test.mjs`** | Local API smoke test without Bubble |
 

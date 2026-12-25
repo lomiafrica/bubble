@@ -15,13 +15,6 @@
             "editor": "Checkbox",
             "name": "show_methods",
             "rank": 0
-        },
-        "LON": {
-            "caption": "Show secured badge",
-            "default_val": true,
-            "editor": "Checkbox",
-            "name": "show_secured",
-            "rank": 1
         }
     },
     "icon": "material outlined verified_user",

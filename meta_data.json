@@ -10,5 +10,5 @@
     "license": "open_source",
     "link": "https://lomi.africa",
     "name": "lomi.",
-    "plugin_instructions": "1. Install the plugin and open Plugins → lomi.\n2. Paste test API secret (lomi_sk_test_…) under Development and live secret (lomi_sk_live_…) under Production.\n3. Add the webhook secret for Verify and parse webhook.\n4. Workflow: Build checkout URLs → Create checkout session → Redirect (or Pay button).\n5. Success page: Complete if paid. Webhook: see docs/WEBHOOK_WORKFLOW.md.\n6. Upload assets from assets/ after first sync if CDN URLs are empty.\n\nFull guide: docs/SETUP.md in the plugin repository."
+    "plugin_instructions": "1. Install the plugin and open Plugins, then lomi.\n2. Paste the test secret key under Development and the live secret key under Production.\n3. Add the webhook secret.\n4. Workflow: Build checkout URLs, then Create checkout session, then Redirect to checkout or the lomi. Pay button.\n5. Success page: Complete if paid. Webhook: see docs/WEBHOOK_WORKFLOW.md.\n6. Upload assets from assets/ after the first sync if images are missing.\n\nFull guide: docs/SETUP.md in the plugin repository."
 }

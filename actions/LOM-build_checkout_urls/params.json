@@ -1,7 +1,7 @@
 {
     "category": "plugins",
     "display": "Build checkout URLs",
-    "doc": "Builds success_url and cancel_url with thing_id and session placeholder for create checkout session.",
+    "doc": "Builds the success and cancel URLs for Create checkout session.",
     "type": "server_side",
     "fields": {
         "LOM": {
@@ -30,13 +30,13 @@
     },
     "returned_values": {
         "LOP": {
-            "caption": "success_url",
+            "caption": "Success URL",
             "name": "success_url",
             "rank": 0,
             "value": "text"
         },
         "LOQ": {
-            "caption": "cancel_url",
+            "caption": "Cancel URL",
             "name": "cancel_url",
             "rank": 1,
             "value": "text"

@@ -1,12 +1,12 @@
 {
     "category": "plugins",
     "display": "Verify webhook signature",
-    "doc": "Use in a Bubble API workflow before processing lomi. webhook events. Compares HMAC-SHA256 of the raw body against X-Lomi-Signature.",
+    "doc": "Use in a backend workflow before processing lomi. webhook events.",
     "type": "server_side",
     "fields": {
         "LOM": {
             "caption": "Raw body",
-            "doc": "Unparsed request body string from the incoming webhook",
+            "doc": "Unparsed request body from the incoming webhook",
             "editor": "DynamicValue",
             "name": "raw_body",
             "rank": 0,
@@ -14,7 +14,7 @@
         },
         "LON": {
             "caption": "Signature",
-            "doc": "Value of the X-Lomi-Signature header",
+            "doc": "X-Lomi-Signature header value",
             "editor": "DynamicValue",
             "name": "signature",
             "rank": 1,
@@ -23,7 +23,7 @@
     },
     "returned_values": {
         "LOO": {
-            "caption": "valid",
+            "caption": "Valid",
             "name": "valid",
             "rank": 0,
             "value": "boolean"

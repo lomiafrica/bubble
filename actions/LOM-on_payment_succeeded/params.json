@@ -1,7 +1,7 @@
 {
     "category": "plugins",
     "display": "On payment succeeded",
-    "doc": "Use after verifying a PAYMENT_SUCCEEDED webhook. Fetches session and confirms status is completed.",
+    "doc": "Use after verifying a payment succeeded webhook. Confirms the checkout session is completed.",
     "type": "server_side",
     "fields": {
         "LOM": {
@@ -13,7 +13,7 @@
         },
         "LON": {
             "caption": "Event",
-            "doc": "Optional guard — should be PAYMENT_SUCCEEDED",
+            "doc": "Optional. Must be PAYMENT_SUCCEEDED.",
             "editor": "DynamicValue",
             "name": "event",
             "optional": true,
@@ -23,43 +23,43 @@
     },
     "returned_values": {
         "LOO": {
-            "caption": "paid",
+            "caption": "Paid",
             "name": "paid",
             "rank": 0,
             "value": "boolean"
         },
         "LOP": {
-            "caption": "checkout_session_id",
+            "caption": "Checkout session ID",
             "name": "checkout_session_id",
             "rank": 1,
             "value": "text"
         },
         "LOQ": {
-            "caption": "transaction_id",
+            "caption": "Transaction ID",
             "name": "transaction_id",
             "rank": 2,
             "value": "text"
         },
         "LOR": {
-            "caption": "amount",
+            "caption": "Amount",
             "name": "amount",
             "rank": 3,
             "value": "number"
         },
         "LOS": {
-            "caption": "currency_code",
+            "caption": "Currency",
             "name": "currency_code",
             "rank": 4,
             "value": "text"
         },
         "LOT": {
-            "caption": "metadata_json",
+            "caption": "Metadata (JSON)",
             "name": "metadata_json",
             "rank": 5,
             "value": "text"
         },
         "LOU": {
-            "caption": "bubble_thing_id",
+            "caption": "Bubble Thing ID",
             "name": "bubble_thing_id",
             "rank": 6,
             "value": "text"

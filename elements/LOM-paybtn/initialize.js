@@ -1,9 +1,6 @@
 function (instance, context) {
   instance.data.buttonId = 'lomi-btn-' + Date.now() + '-' + Math.floor(Math.random() * 100000);
-  instance.data.assetUrls = {
-    payWithLomi: '//dd7tel2830j4w.cloudfront.net/plugins/lomi/pay-with-lomi.webp',
-    securedByLomi: '//dd7tel2830j4w.cloudfront.net/plugins/lomi/secured-by-lomi.webp',
-  };
+  instance.data.payWithLomiUrl = '//dd7tel2830j4w.cloudfront.net/plugins/lomi/pay-with-lomi.webp';
 
   instance.data.markRedirect = function () {
     if (
@@ -73,7 +70,7 @@ function (instance, context) {
   };
 
   var blockId = instance.data.buttonId + '-block';
-  var payImg = instance.data.assetUrls.payWithLomi;
+  var payImg = instance.data.payWithLomiUrl;
   var markup =
     '<div class="lomi-pay-block hide" id="' +
     blockId +
@@ -88,9 +85,6 @@ function (instance, context) {
     payImg +
     '" />' +
     '</button>' +
-    '<img class="lomi-secured-badge" alt="Secured by lomi." src="' +
-    instance.data.assetUrls.securedByLomi +
-    '" />' +
     '</div>';
 
   instance.canvas.append($(markup));
