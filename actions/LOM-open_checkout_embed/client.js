@@ -1,7 +1,7 @@
 function (properties, context) {
   var url = properties.checkout_url;
   if (!url) {
-    throw new Error('checkout_url is required');
+    throw new Error('Checkout URL is required. Run “Create checkout session” first.');
   }
 
   var dispatchComplete = function (payload) {
@@ -11,11 +11,6 @@ function (properties, context) {
       );
     } catch (e) {
       // ignore
-    }
-    if (properties.trigger_complete_event) {
-      if (typeof bubble_fn_lomi_checkout_complete === 'function') {
-        bubble_fn_lomi_checkout_complete(payload);
-      }
     }
   };
 

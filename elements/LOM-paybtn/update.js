@@ -19,17 +19,9 @@ function (instance, properties, context) {
     block.classList.remove('hide');
   }
 
-  var badge = block.querySelector('.lomi-secured-badge');
-  if (badge) {
-    badge.style.display = properties.show_badge === false ? 'none' : 'inline-block';
-    if (instance.data.assetUrls && instance.data.assetUrls.securedByLomi) {
-      badge.src = instance.data.assetUrls.securedByLomi;
-    }
-  }
-
   var payImage = block.querySelector('.lomi-pay-image');
-  if (payImage && instance.data.assetUrls && instance.data.assetUrls.payWithLomi) {
-    payImage.src = instance.data.assetUrls.payWithLomi;
+  if (payImage && instance.data.payWithLomiUrl) {
+    payImage.src = instance.data.payWithLomiUrl;
   }
 
   var hasUrl = Boolean(properties.checkout_url);

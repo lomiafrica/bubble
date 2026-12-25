@@ -1,7 +1,7 @@
 {
     "category": "plugins",
     "display": "Complete if paid",
-    "doc": "Call on the success page. Returns paid=true when session status is completed.",
+    "doc": "Call on the success page. Returns Paid when the checkout session is completed.",
     "type": "server_side",
     "fields": {
         "LOM": {
@@ -14,37 +14,37 @@
     },
     "returned_values": {
         "LON": {
-            "caption": "paid",
+            "caption": "Paid",
             "name": "paid",
             "rank": 0,
             "value": "boolean"
         },
         "LOO": {
-            "caption": "checkout_session_id",
+            "caption": "Checkout session ID",
             "name": "checkout_session_id",
             "rank": 1,
             "value": "text"
         },
         "LOP": {
-            "caption": "status",
+            "caption": "Status",
             "name": "status",
             "rank": 2,
             "value": "text"
         },
         "LOQ": {
-            "caption": "transaction_id",
+            "caption": "Transaction ID",
             "name": "transaction_id",
             "rank": 3,
             "value": "text"
         },
         "LOR": {
-            "caption": "amount",
+            "caption": "Amount",
             "name": "amount",
             "rank": 4,
             "value": "number"
         },
         "LOS": {
-            "caption": "metadata_json",
+            "caption": "Metadata (JSON)",
             "name": "metadata_json",
             "rank": 5,
             "value": "text"

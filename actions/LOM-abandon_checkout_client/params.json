@@ -1,7 +1,6 @@
 {
     "category": "plugins",
     "display": "Abandon checkout",
-    "doc": "Clears redirect flag and fires lomi:checkout-abandon for workflows. Pair with server Abandon checkout on cancel pages.",
     "type": "client_side",
     "fields": {
         "LOM": {

@@ -10,12 +10,5 @@ function (instance, properties, context) {
     block.classList.remove('hide');
   }
 
-  var methods = block.querySelector('.lomi-branding__methods');
-  var secured = block.querySelector('.lomi-branding__secured');
-  if (methods) {
-    methods.style.display = properties.show_methods === false ? 'none' : 'flex';
-  }
-  if (secured) {
-    secured.style.display = properties.show_secured === false ? 'none' : 'inline-block';
-  }
+  block.style.display = properties.show_methods === false ? 'none' : 'flex';
 }

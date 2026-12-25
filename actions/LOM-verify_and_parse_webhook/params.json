@@ -12,7 +12,7 @@
         },
         "LON": {
             "caption": "Signature",
-            "doc": "X-Lomi-Signature header",
+            "doc": "X-Lomi-Signature header value",
             "editor": "DynamicValue",
             "name": "signature",
             "rank": 1,
@@ -29,37 +29,37 @@
     },
     "returned_values": {
         "LOP": {
-            "caption": "valid",
+            "caption": "Valid",
             "name": "valid",
             "rank": 0,
             "value": "boolean"
         },
         "LOQ": {
-            "caption": "event",
+            "caption": "Event",
             "name": "event",
             "rank": 1,
             "value": "text"
         },
         "LOR": {
-            "caption": "checkout_session_id",
+            "caption": "Checkout session ID",
             "name": "checkout_session_id",
             "rank": 2,
             "value": "text"
         },
         "LOS": {
-            "caption": "transaction_id",
+            "caption": "Transaction ID",
             "name": "transaction_id",
             "rank": 3,
             "value": "text"
         },
         "LOT": {
-            "caption": "bubble_thing_id",
+            "caption": "Bubble Thing ID",
             "name": "bubble_thing_id",
             "rank": 4,
             "value": "text"
         },
         "LOU": {
-            "caption": "metadata_json",
+            "caption": "Metadata (JSON)",
             "name": "metadata_json",
             "rank": 5,
             "value": "text"

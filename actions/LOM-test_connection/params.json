@@ -5,31 +5,31 @@
     "fields": {},
     "returned_values": {
         "LOM": {
-            "caption": "ok",
+            "caption": "Connected",
             "name": "ok",
             "rank": 0,
             "value": "boolean"
         },
         "LON": {
-            "caption": "organization_id",
+            "caption": "Organization ID",
             "name": "organization_id",
             "rank": 1,
             "value": "text"
         },
         "LOO": {
-            "caption": "environment",
+            "caption": "Environment",
             "name": "environment",
             "rank": 2,
             "value": "text"
         },
         "LOP": {
-            "caption": "webhook_secret_configured",
+            "caption": "Webhook secret configured",
             "name": "webhook_secret_configured",
             "rank": 3,
             "value": "boolean"
         },
         "LOQ": {
-            "caption": "message",
+            "caption": "Message",
             "name": "message",
             "rank": 4,
             "value": "text"

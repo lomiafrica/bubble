@@ -4,10 +4,6 @@
             "name": "pay_with_lomi",
             "url": "//dd7tel2830j4w.cloudfront.net/plugins/lomi/pay-with-lomi.webp"
         },
-        "LOB": {
-            "name": "secured_by_lomi",
-            "url": "//dd7tel2830j4w.cloudfront.net/plugins/lomi/secured-by-lomi.webp"
-        },
         "LOC": {
             "name": "wave",
             "url": "//dd7tel2830j4w.cloudfront.net/plugins/lomi/wave.webp"
@@ -44,12 +40,12 @@
     "shared_keys": {
         "LOK": {
             "caption": "API Secret Key",
-            "doc": "Server-side secret from the lomi. dashboard (lomi_sk_test_… in Development, lomi_sk_live_… in Production). Bubble picks sandbox vs live API host from the key prefix automatically.",
+            "doc": "Secret key from the lomi. dashboard. Use the test key in Development and the live key in Production.",
             "type": "private"
         },
         "LOL": {
             "caption": "Webhook secret",
-            "doc": "Signing secret (whsec_…) matching the same environment as your API key. Required for PAYMENT_SUCCEEDED and REFUND_COMPLETED. Run the Test connection action after saving both fields.",
+            "doc": "Webhook secret from the lomi. dashboard, for the same environment as the secret key.",
             "type": "private"
         }
     }

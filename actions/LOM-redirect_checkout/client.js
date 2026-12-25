@@ -1,7 +1,7 @@
 function (properties, context) {
   var url = properties.checkout_url;
   if (!url) {
-    throw new Error('checkout_url is required. Run “Create checkout session” first.');
+    throw new Error('Checkout URL is required. Run “Create checkout session” first.');
   }
   if (
     window.__lomiBubblePlugin &&

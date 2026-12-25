@@ -5,7 +5,7 @@
     "fields": {
         "LOM": {
             "caption": "Amount",
-            "doc": "For XOF use whole francs. For USD/EUR use major units. Ignored when line_items_json is set.",
+            "doc": "For XOF, use whole francs. For USD or EUR, use the main unit. Ignored when line items are set.",
             "editor": "DynamicValue",
             "name": "amount",
             "optional": true,
@@ -99,7 +99,7 @@
         },
         "LOY": {
             "caption": "Line items (JSON)",
-            "doc": "Array of { price_id, quantity, metadata? }. When set, amount is calculated by the API.",
+            "doc": "JSON array of items with price_id and quantity. When set, the amount is calculated from the items.",
             "editor": "DynamicValue",
             "name": "line_items_json",
             "optional": true,
@@ -108,7 +108,7 @@
         },
         "LOZ": {
             "caption": "Bubble Thing type",
-            "doc": "e.g. Order — stored in metadata.bubble_thing_type",
+            "doc": "For example, Order",
             "editor": "DynamicValue",
             "name": "bubble_thing_type",
             "optional": true,
@@ -197,7 +197,6 @@
         },
         "LOk": {
             "caption": "App version",
-            "doc": "live or test — stored in metadata.bubble_app_version",
             "editor": "StaticText",
             "name": "bubble_app_version",
             "optional": true,
@@ -206,37 +205,37 @@
     },
     "returned_values": {
         "LOl": {
-            "caption": "checkout_session_id",
+            "caption": "Checkout session ID",
             "name": "checkout_session_id",
             "rank": 0,
             "value": "text"
         },
         "LOm": {
-            "caption": "checkout_url",
+            "caption": "Checkout URL",
             "name": "checkout_url",
             "rank": 1,
             "value": "text"
         },
         "LOn": {
-            "caption": "status",
+            "caption": "Status",
             "name": "status",
             "rank": 2,
             "value": "text"
         },
         "LOo": {
-            "caption": "amount",
+            "caption": "Amount",
             "name": "amount",
             "rank": 3,
             "value": "number"
         },
         "LOp": {
-            "caption": "currency_code",
+            "caption": "Currency",
             "name": "currency_code",
             "rank": 4,
             "value": "text"
         },
         "LOq": {
-            "caption": "metadata_json",
+            "caption": "Metadata (JSON)",
             "name": "metadata_json",
             "rank": 5,
             "value": "text"

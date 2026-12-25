@@ -13,55 +13,55 @@
     },
     "returned_values": {
         "LON": {
-            "caption": "checkout_session_id",
+            "caption": "Checkout session ID",
             "name": "checkout_session_id",
             "rank": 0,
             "value": "text"
         },
         "LOO": {
-            "caption": "checkout_url",
+            "caption": "Checkout URL",
             "name": "checkout_url",
             "rank": 1,
             "value": "text"
         },
         "LOP": {
-            "caption": "status",
+            "caption": "Status",
             "name": "status",
             "rank": 2,
             "value": "text"
         },
         "LOQ": {
-            "caption": "amount",
+            "caption": "Amount",
             "name": "amount",
             "rank": 3,
             "value": "number"
         },
         "LOR": {
-            "caption": "currency_code",
+            "caption": "Currency",
             "name": "currency_code",
             "rank": 4,
             "value": "text"
         },
         "LOS": {
-            "caption": "customer_email",
+            "caption": "Customer email",
             "name": "customer_email",
             "rank": 5,
             "value": "text"
         },
         "LOT": {
-            "caption": "transaction_id",
+            "caption": "Transaction ID",
             "name": "transaction_id",
             "rank": 6,
             "value": "text"
         },
         "LOU": {
-            "caption": "metadata_json",
+            "caption": "Metadata (JSON)",
             "name": "metadata_json",
             "rank": 7,
             "value": "text"
         },
         "LOV": {
-            "caption": "updated_at",
+            "caption": "Updated at",
             "name": "updated_at",
             "rank": 8,
             "value": "text"

@@ -42,14 +42,19 @@ function lomiParseJsonField(value, fieldName) {
   try {
     return JSON.parse(String(value));
   } catch (e) {
-    throw new Error(fieldName + ' must be valid JSON');
+    var labels = {
+      line_items_json: 'Line items (JSON)',
+      metadata_json: 'Metadata (JSON)',
+      raw_body: 'Raw body',
+    };
+    throw new Error((labels[fieldName] || fieldName) + ' must be valid JSON');
   }
 }
 
 function lomiRequireApiKey(context) {
   var apiKey = context.keys['API Secret Key'];
   if (!apiKey) {
-    throw new Error('lomi. API secret key is not configured in Plugins → lomi.');
+    throw new Error('lomi. secret key is not configured. Add it in the plugin settings.');
   }
   return apiKey;
 }
@@ -77,15 +82,15 @@ function lomiFormatMerchantFacingError(httpCode, detail, apiKey, json) {
   var modeLabel = lomiIsTestApiKey(apiKey) ? 'test' : 'live';
   switch (Number(httpCode)) {
     case 401:
-      return 'Invalid secret API key for ' + modeLabel + ' mode. Copy the key from Dashboard → Developers → API keys.' + reference;
+      return 'Invalid secret key for ' + modeLabel + ' mode.' + reference;
     case 403:
-      return 'This API key cannot perform this action. Check key permissions in the lomi. dashboard.' + reference;
+      return 'This secret key cannot perform this action.' + reference;
     case 404:
-      return 'lomi. could not find this resource. Confirm Development vs Production keys match your dashboard.' + reference;
+      return 'lomi. could not find what was requested. Check that the secret key is for the same environment.' + reference;
     case 422:
       return 'Payment could not be created: ' + detail + '.' + reference;
     default:
-      return 'lomi. returned an error (' + httpCode + '): ' + detail + '.' + reference + ' See docs.lomi.africa/build/ecommerce-extensions/bubble.';
+      return 'lomi. returned an error (' + httpCode + '): ' + detail + '.' + reference;
   }
 }
 
@@ -249,7 +254,7 @@ function lomiBuildCheckoutUrls(properties) {
 async function (properties, context) {
   var webhookSecret = context.keys['Webhook secret'];
   if (!webhookSecret) {
-    throw new Error('Webhook secret is not configured in Plugins → lomi.');
+    throw new Error('lomi. webhook secret is not configured. Add it in the plugin settings.');
   }
   var valid = lomiVerifyWebhookSignature(
     properties.raw_body,
